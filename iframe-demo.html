@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>iframes</title>
+</head>
+<body>
+    <!-- Un elemento iframe permite mostrar el contenido de una pagina (documento html) web dentro de otra,
+     permitiendo controlar la interaccion de la pagina que se muestra con el resto del documento -->
+    <h1>Imagenes de mascotas a traves de elementos iframe</h1>
+
+    <ul>
+        <li><a href="cara-info.html" target="iframe1">Cara Info</a></li>
+        <li><a href="elementos-basicos-01.html" target="iframe1">Imagen de Tom Holland</a></li>
+        <li><a href="" target="_self">Home</a></li>
+    </ul>
+
+    <iframe src="https://www.nationalgeographic.com/" 
+    frameborder="0" 
+    name="iframe1" 
+    title="Pagina de W3 Schools"
+    style="width: 100%; height: 630px;"></iframe>
+</body>
+</html>
